@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AVICII – Multimédiás bemutató</title>
+    <meta name="description" content="Avicii életút, albumok, videó, kvíz – multimédiás bemutató">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="brand">
+                <img src="assets/images/avicii_logo.jpg" alt="Avicii logó" class="logo">
+            </div>
+            <div class="nav" role="navigation" aria-label="Főmenü">
+                <a class="btn" href="#home">Főoldal</a>
+                <a class="btn" href="#life">Életút</a>
+                <a class="btn" href="#albums">Albumok</a>
+                <a class="btn" href="#video">Videó</a>
+                <a class="btn" href="#quiz">Kvíz</a>
+                <a class="btn" href="#awards">Díjak & hatás</a>
+                <a class="btn" href="#fans">Rajongói gondolatok</a>
+                <a class="btn" href="#sources">Források</a>
+                <button class="btn" id="music-btn" type="button">🎵 Zene: KI</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- háttérzene -->
+    <<audio id="bg-music" src="assets/audio/background.mp3" loop autoplay muted></audio>
+
+
+     <main>
+         <!-- FŐOLDAL -->
+         <section id="home" class="grid cols-2">
+             <div>
+                 <h1>AVICII</h1>
+                 <p class="muted">Tim Bergling (1989–2018) – a modern EDM egyik ikonja.</p>
+                 <p class="soft">Fedezd fel az életútját, albumait, nézz meg kliprészletet, és teszteld a tudásod a kvízben.</p>
+                 <div class="tags">
+                     <span class="tag">EDM</span><span class="tag">Producer</span><span class="tag">DJ</span><span class="tag">Crossover</span>
+                 </div>
+             </div>
+             <div class="card">
+                 <img src="assets/images/avicii.jpg" alt="Avicii portré">
+             </div>
+             <div class="media-row">
+                 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3xNvgP5eZ49TIhcpCe28pu?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+             </div>
+
+             <div class="media-row">
+                 <div class="album-card">
+                     <img src="assets/images/forever.jpg" alt="Avicii Forever borító" />
+                     <div class="album-info">
+                         <h3>Avicii Forever</h3>
+                         <p>
+                             Emlékalbum és projekt, amely Tim Bergling örökségét őrzi.
+                             A kiadvány és koncertsorozat világszerte rajongók millióinak jelentett kapaszkodót.
+                         </p>
+                         <a href="https://avicii.com" target="_blank" class="btn">További információ</a>
+                     </div>
+                 </div>
+             </div>
+
+
+         </section>
+
+         <!-- ÉLETÚT -->
+         <section id="life" class="grid cols-2">
+             <div>
+                 <h2>Életút</h2>
+                 <p class="soft">
+                     Avicii (eredeti nevén Tim Bergling, 1989–2018) svéd DJ és producer, aki fiatal kora ellenére
+                     forradalmasította az elektronikus zenét. Az áttörést a <strong>Levels</strong> (2011) hozta meg,
+                     amely világszerte a táncparkettek himnuszává vált.
+                 </p>
+                 <p class="soft">
+                     2013-ban megjelent <em>True</em> albuma új irányt jelölt ki az EDM-ben, hiszen bátran ötvözte a
+                     country és folk elemeket az elektronikával. Ennek legismertebb slágere a <strong>Wake Me Up</strong>
+                     és a <strong>Hey Brother</strong>, amelyek generációk himnuszai lettek. 2015-ben a
+                     <em>Stories</em> albummal folytatta a sikersorozatot, rajta a <strong>Waiting for Love</strong>-val.
+                 </p>
+                 <p class="soft">
+                     Avicii együttműködött a világ legnagyobb előadóival – például Madonnával, a Coldplay-jel vagy Rita Orával –,
+                     és producerként is rengeteg fiatal zenészt inspirált. Stílusát a dallamos dropok, fülbemászó énekek
+                     és a műfajok határainak feszegetése jellemezte.
+                 </p>
+                 <p class="soft">
+                     2016-ban egészségi okok miatt visszavonult a turnézástól, de stúdióban továbbra is alkotott.
+                     2018. április 20-án, mindössze 28 évesen hunyt el Ománban. Rövid, de rendkívül hatásos pályafutása
+                     örökre nyomot hagyott a zeneiparban. Posztumusz megjelent <em>Tim</em> (2019) albuma is, amely
+                     lezárta életművét.
+                 </p>
+                 <p class="soft">
+                     Halála után jött létre az <strong>Avicii Forever</strong> projekt, amely emlékkoncertekkel és kiadványokkal
+                     tiszteleg munkássága előtt. Az üzenete máig él: Avicii örökre része marad a modern elektronikus zene történetének.
+                 </p>
+
+                 <div class="actions">
+                     <button class="btn" type="button" id="play-levels">Részlet: Levels ▶</button>
+                     <audio id="audio-levels" src="assets/audio/levels.mp3" preload="metadata"></audio>
+                 </div>
+             </div>
+             <div class="card">
+                 <img src="assets/images/avicii_tour.jpg" alt="Avicii koncerten">
+             </div>
+         </section>
+
+         <!-- AVICII GONDOLATOK (idézetek tőle) -->
+         <section id="avicii-quotes">
+             <h2 class="center">Avicii/Tim gondolatok</h2>
+             <div class="quote-box" aria-live="polite">
+                 <p id="quote-text-avicii">„Egyszer magad mögött hagyod ezt a világot, szóval emlékezetes életet élj!”</p>
+                 <div class="quote-controls">
+                     <button type="button" id="prev-quote-avicii" aria-label="Előző">⟨</button>
+                     <button type="button" id="next-quote-avicii" aria-label="Következő">⟩</button>
+                 </div>
+             </div>
+         </section>
+
+
+         <!-- ALBUMOK -->
+         <section id="albums">
+             <h2>Albumok</h2>
+             <div class="albums">
+                 <div class="card">
+                     <img src="assets/images/true.png" alt="True (2013) borító">
+                     <p class="soft"><strong>True (2013)</strong> – Wake Me Up, Hey Brother</p>
+                 </div>
+                 <div class="card">
+                     <img src="assets/images/stories.png" alt="Stories (2015) borító">
+                     <p class="soft"><strong>Stories (2015)</strong> – Waiting for Love</p>
+                 </div>
+                 <div class="card">
+                     <img src="assets/images/tim.png" alt="TIM (2019) borító">
+                     <p class="soft"><strong>TIM (2019)</strong> – SOS, Heaven</p>
+                 </div>
+                 <!-- ÚJ: Avicii Forever -->
+                 <div class="card">
+                     <img src="assets/images/forever.jpg" alt="Avicii Forever (2021) borító">
+                     <p class="soft"><strong>Avicii Forever (2021)</strong> – Tribute / válogatás</p>
+                 </div>
+             </div>
+         </section>
+
+         <!-- VIDEÓ -->
+         <section id="video" class="grid cols-2">
+             <div>
+                 <h2>Videó – Levels</h2>
+                 <p class="muted">Ha a böngésző nem tudja lejátszani, konvertáld <strong>H.264/AAC</strong> MP4-re.</p>
+                 <div class="pill ok">MP4 javasolt</div>
+             </div>
+             <div class="card">
+                 <video src="assets/video/levels.mp4" controls preload="metadata"></video>
+             </div>
+         </section>
+
+         <!-- KVÍZ -->
+         <section id="quiz">
+             <h2>Kvíz</h2>
+             <form class="kviz" id="quiz-form">
+                 <div class="card">
+                     <p><strong>1)</strong> Melyik dal hozta meg az áttörést Aviciinek?</p>
+                     <label><input type="radio" name="q1" value="1"> Levels</label>
+                     <label><input type="radio" name="q1" value="0"> Lonely Together</label>
+                     <label><input type="radio" name="q1" value="0"> Broken Arrows</label>
+                 </div>
+                 <div class="card">
+                     <p><strong>2)</strong> Melyik album jelent meg 2013-ban?</p>
+                     <label><input type="radio" name="q2" value="0"> Stories</label>
+                     <label><input type="radio" name="q2" value="1"> True</label>
+                     <label><input type="radio" name="q2" value="0"> TIM</label>
+                 </div>
+                 <div class="card">
+                     <p><strong>3)</strong> Melyik dalban működött együtt Aloe Blacc-kal?</p>
+                     <label><input type="radio" name="q3" value="1"> Wake Me Up</label>
+                     <label><input type="radio" name="q3" value="0"> Hey Brother</label>
+                     <label><input type="radio" name="q3" value="0"> Addicted To You</label>
+                 </div>
+                 <div class="card">
+                     <p><strong>4)</strong> Hol található az Avicii Experience kiállítás?</p>
+                     <label><input type="radio" name="q4" value="0"> Göteborg</label>
+                     <label><input type="radio" name="q4" value="1"> Stockholm</label>
+                     <label><input type="radio" name="q4" value="0"> Uppsala</label>
+                 </div>
+                 <div class="card">
+                     <p><strong>5)</strong> Melyik évben született Avicii/Tim Bergling?</p>
+                     <label><input type="radio" name="q5" value="1"> 1989</label>
+                     <label><input type="radio" name="q5" value="0"> 1990</label>
+                     <label><input type="radio" name="q5" value="0"> 1988</label>
+                 </div>
+                 <div class="kviz-actions">
+                     <button class="btn" type="submit">Eredmény kiértékelése</button>
+                     <button class="btn" type="button" id="reset-quiz">Visszaállítás</button>
+                     <span id="quiz-result" class="pill" aria-live="polite"></span>
+                 </div>
+
+             </form>
+         </section>
+
+         <!-- DÍJAK & HATÁS -->
+         <section id="awards">
+             <h2>Díjak és hatás</h2>
+             <p class="soft">
+                 Avicii a 2010-es évek EDM hullámának kulcsfigurája volt. Számos jelölést és díjat kapott (Grammy-jelölések:
+                 <em>Sunshine</em>, <em>Levels</em> remix), miközben a crossover hangzásával rádiós áttörést ért el.
+             </p>
+             <div class="awards-grid">
+                 <div class="card">
+                     <img src="assets/images/awards_1.jpg" alt="Díjátadó">
+                     <p class="muted">Billboard Music Awards – jelölések</p>
+                 </div>
+                 <div class="card">
+                     <img src="assets/images/awards_2.jpg" alt="MTV EMA">
+                     <p class="muted">MTV EMA – fellépések / jelölések</p>
+                 </div>
+                 <div class="card">
+                     <img src="assets/images/awards_3.jpg" alt="Grammy">
+                     <p class="muted">Grammy-jelölések</p>
+                 </div>
+             </div>
+             <div class="actions">
+                 <button class="btn" type="button" id="play-wmu">Részlet: Wake Me Up ▶</button>
+                 <audio id="audio-wmu" src="assets/audio/wake_me_up.mp3" preload="metadata"></audio>
+             </div>
+         </section>
+
+         <!-- RAJONGÓI GONDOLATOK CAROUSEL -->
+         <section id="fans">
+             <h2 class="center">Rajongói gondolatok</h2>
+             <div class="quote-box" aria-live="polite">
+                 <p id="quote-text">„Avicii zenéje tanított meg hinni abban, hogy a zene képes összekötni a világot.”</p>
+                 <div class="quote-controls">
+                     <button type="button" id="prev-quote" aria-label="Előző">⟨</button>
+                     <button type="button" id="next-quote" aria-label="Következő">⟩</button>
+                 </div>
+             </div>
+         </section>
+
+         <!-- FORRÁSOK -->
+         <section id="sources" class="sources">
+             <h2>Források</h2>
+             <p class="soft">A felhasznált képek, hangok és videók forrásai:</p>
+             <ul>
+                 <li><a href="https://avicii.com" target="_blank" rel="noopener">Avicii – Official</a></li>
+                 <li><a href="https://en.wikipedia.org/wiki/Avicii" target="_blank" rel="noopener">Wikipedia – Avicii</a></li>
+                 <li><a href="https://www.billboard.com/artist/avicii/" target="_blank" rel="noopener">Billboard – Avicii</a></li>
+                 <li><a href="https://open.spotify.com/artist/1vCWHaC5f2uS3yhpwWbIA6" target="_blank" rel="noopener">Spotify – Avicii</a></li>
+                 <li><a href="https://www.youtube.com/@AviciiOfficialVEVO" target="_blank" rel="noopener">YouTube – Avicii VEVO</a></li>
+             </ul>
+
+         </section>
+
+         <div class="footer">© Avicii bemutató – oktatási célra</div>
+     </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
